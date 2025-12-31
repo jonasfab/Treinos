@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BioMetric | Domine a Execução</title>
+    <link rel="icon" type="image/x-icon" href="./assets/img/icon-treino.png" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="./index.html">
+                <div class="logo">BIOMETRIC<span>.</span></div>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="#fecond" class="activer">Treinos</a></li>
+                <li>
+                    <div class="dropdown"><a class="dropbtn" onclick="myFunction()">Cálculos</a>
+                        <div class="dropdown-content" id="myDropdown">
+                            <div class="myDropdown-iconi"><i class="bi bi-caret-up-fill"></i></div>
+                            <a href="./calculation.html">Calorias</a>
+                            <a href="./imc.html">IMC</a>
+                        </div>
+                    </div>
+                </li>
+                <li><a href="#fourth">plano</a></li>
+
+
+            </ul>
+
+            <div class="menu-icon" onclick="toggleMenu()">
+                <i class="bi bi-list" id="icon-menu"></i>
+            </div>
+
+            <ul class="nav-links_buger" id="mobileMenu">
+                <li><a href="#fecond" onclick="toggleMenu()"><i class="bi bi-arrow-bar-left"></i> Treinos</a></li>
+                <li><a href="./calculation.html"><i class="bi bi-arrow-bar-left"></i> Cálculo de Calorias</a></li>
+                <li><a href="./imc.html"><i class="bi bi-arrow-bar-left"></i> Cálculo de IMC</a></li>
+                <li><a href="#fourth" onclick="toggleMenu()"><i class="bi bi-arrow-bar-left"></i> Plano</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="section-first" id="first">
+            <h1>DOMINE CADA REPETIÇÃO</h1>
+            <p>A técnica que separa o resultado da lesão. Biomecânica aplicada ao seu treino.</p>
+            <div class="section-first-button"><a href="#fecond" class="btn-primary">EXPLORAR TUTORIAIS</a></div>
+
+        </section>
+
+        <section class="section-meio-first">
+
+            <div class="card">
+                <p><img src="assets/img/icon-objetivo.png" alt="icon-objetivo"></p>
+                <div class="container">
+                    <h4><b>PROGRESSÃO</b></h4>
+                    <p>Lorem ipsum dolor sit amet, consectetur.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <p><img src="assets/img/icon-academia.png" alt="icon-academia"></p>
+                <div class="container">
+                    <h4><b>EXERCÍCIO</b></h4>
+                    <p>Lorem ipsum dolor sit amet, consectetur.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <p><img src="assets/img/icon-salada.png" alt="icon-salada"></p>
+                <div class="container">
+                    <h4><b>NUTRIÇÃO</b></h4>
+                    <p>Lorem ipsum dolor sit amet, consectetur.</p>
+
+                </div>
+            </div>
+            <div class="card">
+                <p><img src="assets/img/icon-confianca.png" alt="icon-confianca"></p>
+                <div class="container">
+                    <h4><b>CONFIANÇA</b></h4>
+                    <p>Lorem ipsum dolor sit amet, consectetur.</p>
+
+                </div>
+            </div>
+
+        </section>
+
+        <section class="section-fecond" id="fecond">
+
+            <h2>ENCICLOPÉDIA DA EXECUÇÃO</h2>
+            <div class="section-fecond-traco"><span></span></div>
+
+            <div class="grid-container">
+
+                <div class="card">
+                    <div class="video-placeholder"><span><img src="assets/img/Supino-Reto.avif"></span></div>
+                    <div class="card-content">
+                        <h3>Supino Reto</h3>
+                        <p>Foco: Peitoral Maior (Base de força)</p>
+                        <div class="card-link">
+                            <a href="./treinos/treino1.html">Ver Técnica</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="video-placeholder"><span><img src="assets/img/Crucifixo Máquina.jpg"></span></div>
+                    <div class="card-content">
+                        <h3>Crucifixo Máquina</h3>
+                        <p>Foco: Isolamento e alongamento do peito</p>
+                        <div class="card-link">
+                            <a href="./treinos/treino1.html">Ver Técnica</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="video-placeholder"><span><img src="assets/img/Puxada-Alta.jpg"></span></div>
+                    <div class="card-content">
+                        <h3>Puxada Alta</h3>
+                        <p>Foco: Latíssimo do Dorso (Largura das costas)</p>
+                        <div class="card-link">
+                            <a href="./treinos/treino1.html">Ver Técnica</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="video-placeholder"><span><img src="assets/img/Remada Curvada.png"></span></div>
+                    <div class="card-content">
+                        <h3>Remada Curvada</h3>
+                        <p>Foco: Densidade e espessura das costas</p>
+                        <div class="card-link">
+                            <a href="./treinos/treino1.html">Ver Técnica</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="video-placeholder"><span><img src="assets/img/Agachamento Livre.png"></span></div>
+                    <div class="card-content">
+                        <h3>Agachamento Livre</h3>
+                        <p>Foco: Quadríceps, Glúteos e Core</p>
+                        <div class="card-link">
+                            <a href="./treinos/treino1.html">Ver Técnica</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="video-placeholder"><span><img src="assets/img/Stiff.jpg"></span></div>
+                    <div class="card-content">
+                        <h3>Stiff</h3>
+                        <p>Foco: Posteriores de coxa e Glúteos</p>
+                        <div class="card-link">
+                            <a href="./treinos/treino1.html">Ver Técnica</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="video-placeholder"><span><img src="assets/img/Elevação Lateral.png"></span></div>
+                    <div class="card-content">
+                        <h3>Elevação Lateral</h3>
+                        <p>Foco: Deltoide Lateral (Ombros largos)</p>
+                        <div class="card-link">
+                            <a href="./treinos/treino1.html">Ver Técnica</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="video-placeholder"><span><img src="assets/img/Rosca Direta.jpg"></span></div>
+                    <div class="card-content">
+                        <h3>Rosca Direta</h3>
+                        <p>Foco: Bíceps Braquial</p>
+                        <div class="card-link">
+                            <a href="./treinos/treino1.html">Ver Técnica</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <section class="section-meio-third" id="third">
+            <h2>Resultados Reais</h2>
+            <div class="section-meio-third-traco"><span></span></div>
+
+            <div class="section-meio-third-text">
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Labore culpa adipisci libero. Aspernatur
+                    rem doloremque, illo similique eaque unde commodi!</p>
+            </div>
+        </section>
+
+        <section class="section-meio-plano" id="fourth">
+            <h2>Planos</h2>
+            <div class="section-meio-plano-traco"><span></span></div>
+        </section>
+
+
+        <section class="section-fourth">
+
+
+            <div class="card">
+                <p><img src="./assets/img/icon-alimentacao.png" alt="icon-objetivo"></p>
+                <div class="container">
+                    <h4><b>VITALITY</b></h4>
+                    <p>Nutrição inteligente: Cálculos de macros e guias alimentares focados em queima de gordura.</p>
+                </div>
+                <div class="fourth-card-link">
+                    <h1>R$ 79,99</h1>
+                    <a href="planos/plano1.html">Assinar Plano</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <p><img src="./assets/img/icon-treino.png" alt="icon-academia"></p>
+                <div class="container">
+                    <h4><b>PRO-PERFORMANCE</b></h4>
+                    <p>Metodologia de treino avançada com vídeos técnicos e correção de postura em cada exercício.</p>
+                </div>
+                <div class="fourth-card-link">
+                    <h1>R$ 119,99</h1>
+                    <a href="planos/plano2.html">Assinar Plano</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <p><img src="./assets/img/icon-remedio.png" alt="icon-salada"></p>
+                <div class="container">
+                    <h4><b>ELITE 360</b></h4>
+                    <p>A experiência completa: Treino, dieta e guia de suplementação com monitoramento de progresso.</p>
+                </div>
+                <div class="fourth-card-link">
+                    <h1>R$ 139,99</h1>
+                    <a href="planos/plano3.html">Assinar Plano</a>
+                </div>
+            </div>
+
+
+
+        </section>
+
+
+
+    </main>
+
+    <footer class="main_footer container">
+        <div class="content">
+            <div class="colfooter">
+                <h4 class="titleFooter"> Menu</h4>
+                <ul>
+                    <li><a href="#fecond" title="Página Inícial">Treinos</a></li>
+                    <li><a href="./calculation.html" title="Sobre a Empresa">Cálculo de Calorias</a></li>
+                    <li><a href="./imc.html" title="Sobre a Empresa">Cálculo de IMC</a></li>
+                    <li><a href="#fourth" title="Fale Conosco">Plano</a></li>
+                </ul>
+            </div><!--Col Footer 1-->
+            <div class="colfooter">
+                <h4 class="titleFooter">Contato</h4>
+                <p><i class="bi bi-envelope"> </i> contato@seusite.com.br</p>
+                <p><i class="bi bi-telephone-forward"></i> </i> 21 90000-0000</p>
+                <p><i class="bi bi-whatsapp"></i> </i> 21 90000-0000</p>
+            </div><!--Col Footer 2-->
+            <div class="colfooter">
+                <h4 class="titleFooter"> Localização</h4>
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d467692.39581857994!2d-46.92497282395663!3d-23.681434537389432!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce448183a461d1%3A0x9ba94b08ff335bae!2zU8OjbyBQYXVsbywgU1A!5e0!3m2!1spt-BR!2sbr!4v1767139611269!5m2!1spt-BR!2sbr"
+                    width="100%" height="100%" style="border:0; border-radius: 10px ;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </form>
+            </div><!--Col Footer 3-->
+            <div class="clear"></div>
+        </div><!--Contant-->
+        <div class="main_footer_copy">
+            <div class="main_footer_copy-iconi">
+                <i class="bi bi-facebook"></i>
+                <i class="bi bi-threads"></i>
+                <i class="bi bi-instagram"></i>
+                <i class="bi bi-github"></i>
+            </div>
+            <p class="by">&copy; 2025 Desenvolvido por | <a href="https://jonasfabricio.wuaze.com">Jonas
+                    Fabricio</a></p>
+        </div>
+    </footer>
+
+    <!--Monitoramento de Scroll (Botão Topo)-->
+    <div class="scroll-aparecer">
+        <a href="#first">
+            <i class="bi bi-arrow-up-circle-fill"></i>
+        </a>
+    </div>
+
+    <script>
+        // 1. Controle do Menu Mobile
+        function toggleMenu() {
+            const menu = document.getElementById("mobileMenu");
+            const icon = document.getElementById("icon-menu");
+
+            menu.classList.toggle("active");
+
+            if (menu.classList.contains("active")) {
+                icon.classList.replace("bi-list", "bi-x");
+                document.body.style.overflow = "hidden"; // Trava o scroll ao abrir menu
+            } else {
+                icon.classList.replace("bi-x", "bi-list");
+                document.body.style.overflow = "auto";
+            }
+        }
+
+
+        // 2. Monitoramento de Scroll (Botão Topo)
+        window.addEventListener("scroll", function () {
+            const btnScroll = document.querySelector(".scroll-aparecer");
+            if (window.scrollY > 300) {
+                btnScroll.classList.add("scroll-active");
+            } else {
+                btnScroll.classList.remove("scroll-active");
+            }
+        });
+
+        // 3. Dropdown Button 
+        function myFunction() {
+            document.getElementById("myDropdown").classList.toggle("show");
+        }
+
+        // Close the dropdown if the user clicks outside of it
+        window.onclick = function (e) {
+            if (!e.target.matches('.dropbtn')) {
+                var myDropdown = document.getElementById("myDropdown");
+                if (myDropdown.classList.contains('show')) {
+                    myDropdown.classList.remove('show');
+                }
+            }
+        }
+    </script>
+
+</body>
+
+</html>

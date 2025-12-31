@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BioMetric | Domine a Execução</title>
+    <link rel="icon" type="image/x-icon" href="../assets/img/icon-treino.png" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="../index.html">
+                <div class="logo">BIOMETRIC<span>.</span></div>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="../index.html#fecond" class="activer">Treinos</a></li>
+                <li>
+                    <div class="dropdown"><a class="dropbtn" onclick="myFunction()">Cálculos</a>
+                        <div class="dropdown-content" id="myDropdown">
+                            <div class="myDropdown-iconi"><i class="bi bi-caret-up-fill"></i></div>
+                            <a href="../calculation.html">Calorias</a>
+                            <a href="../imc.html">IMC</a>
+                        </div>
+                    </div>
+                </li>
+                <li><a href="../index.html#fourth">plano</a></li>
+
+
+            </ul>
+
+            <div class="menu-icon" onclick="toggleMenu()">
+                <i class="bi bi-list" id="icon-menu"></i>
+            </div>
+
+            <ul class="nav-links_buger" id="mobileMenu">
+                <li><a href="../index.html#fecond"><i class="bi bi-arrow-bar-left"></i> Treinos</a></li>
+                <li><a href="../calculation.html"><i class="bi bi-arrow-bar-left"></i> Cálculo de Calorias</a></li>
+                <li><a href="../imc.html"><i class="bi bi-arrow-bar-left"></i> Cálculo de IMC</a></li>
+                <li><a href="../index.html#fourth" onclick="toggleMenu()"><i class="bi bi-arrow-bar-left"></i> Plano</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <main>
+        <section class="section-first_calori" id="first">
+            <div class="first_calori-voltar"><a href="javascript:history.back()">Voltar</a></div>
+
+<div class="first_calori-cont">
+    <h2>ASSINATURA: PLANO ELITE 360</h2>
+    <div class="first_calori-cont-traco"><span></span></div>
+    <p>Você está a um passo de transformar sua alimentação com inteligência e ciência.</p>
+
+    <div class="irst_calori-cont-form">
+        <form class="form-grid">
+            <div class="input-group">
+                <label>Nome Completo</label>
+                <input type="text" placeholder="Como no cartão">
+            </div>
+            <div class="input-group">
+                <label>E-mail para Acesso</label>
+                <input type="email" placeholder="seu@email.com">
+            </div>
+
+            <div class="input-group">
+                <label>Número do Cartão</label>
+                <input type="text" placeholder="0000 0000 0000 0000">
+            </div>
+            
+            <div class="form-row-inner" style="display: flex; gap: 20px;">
+                <div class="input-group" style="flex: 1;">
+                    <label>Validade</label>
+                    <input type="text" placeholder="MM/AA">
+                </div>
+                <div class="input-group" style="flex: 1;">
+                    <label>CVV</label>
+                    <input type="text" placeholder="123">
+                </div>
+            </div>
+
+            <button type="submit" class="btn-save">Confirmar Assinatura - R$ 139,99</button>
+
+            <div class="explanation-text">
+                <h3>Resumo dos seus benefícios:</h3>
+                <ul>
+                    <li><strong>Acesso Imediato:</strong> Liberação instantânea após a confirmação.</li>
+                    <li><strong>Segurança:</strong> Seus dados estão protegidos por criptografia de ponta a ponta.</li>
+                    <li><strong>Flexibilidade:</strong> Cancele sua renovação a qualquer momento sem burocracia.</li>
+                    <li><strong>Suporte:</strong> Canal exclusivo para dúvidas sobre sua dieta.</li>
+                </ul>
+            </div>
+        </form>
+    </div>
+</div>
+        </section>
+    </main>
+
+    <section class="section-fourth" style="background: #2b2b2b;">
+
+
+        <div class="card">
+            <p><img src="../assets/img/icon-alimentacao.png" alt="icon-objetivo"></p>
+            <div class="container">
+                <h4><b>VITALITY</b></h4>
+                <p>Nutrição inteligente: Cálculos de macros e guias alimentares focados em queima de gordura.</p>
+            </div>
+            <div class="fourth-card-link">
+                <h1>R$ 79,99</h1>
+                <a href="plano1.html">Assinar Plano</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <p><img src="../assets/img/icon-treino.png" alt="icon-academia"></p>
+            <div class="container">
+                <h4><b>PRO-PERFORMANCE</b></h4>
+                <p>Metodologia de treino avançada com vídeos técnicos e correção de postura em cada exercício.</p>
+            </div>
+            <div class="fourth-card-link">
+                <h1>R$ 119,99</h1>
+                <a href="plano2.html">Assinar Plano</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <p><img src="../assets/img/icon-remedio.png" alt="icon-salada"></p>
+            <div class="container">
+                <h4><b>ELITE 360</b></h4>
+                <p>A experiência completa: Treino, dieta e guia de suplementação com monitoramento de progresso.</p>
+            </div>
+            <div class="fourth-card-link">
+                <h1>R$ 139,99</h1>
+                <a href="">Assinar Plano</a>
+            </div>
+        </div>
+
+
+
+    </section>
+    <style>
+        .irst_calori-cont-form form {
+            display: grid;
+            border: 1px solid #ff6600;
+            background: #2b2b2b;
+            padding: 20px;
+            gap: 25px;
+        }
+
+        .irst_calori-cont-form {
+            padding: 40px;
+
+
+        }
+
+
+        .section-first_calori {
+            width: 100%;
+            height: 100%;
+            background-color: #353535;
+
+        }
+
+        .first_calori-voltar a {
+            text-decoration: none;
+            color: aliceblue;
+            background: #ff6600;
+            padding: 9px;
+            text-transform: uppercase;
+        }
+
+        .first_calori-voltar {
+            padding: 10px;
+            width: 100%;
+            background: #252525;
+
+        }
+
+        .first_calori-voltar a:hover {
+            background: transparent;
+            border: 1px solid #ff6600;
+            color: #ff6600;
+        }
+
+        .first_calori-cont {
+            width: 100%;
+            height: 100%;
+            background-color: #353535;
+        }
+
+        .first_calori-cont H2 {
+            text-align: center;
+            padding-top: 30px;
+            text-transform: uppercase;
+        }
+
+        .first_calori-cont p {
+            text-align: center;
+            padding-top: 30px;
+            text-transform: uppercase;
+        }
+
+        .first_calori-cont-traco {
+            display: flex;
+            justify-content: center;
+        }
+
+        .first_calori-cont span {
+            background: #ff6600;
+            width: 250px;
+            height: 3px;
+        }
+
+
+
+        .form-grid {
+            display: grid;
+            /* Cria 2 colunas de tamanhos iguais */
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .input-group {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .input-group label {
+            color: #ff6600;
+            margin-bottom: 8px;
+            font-size: 0.9rem;
+            font-weight: bold;
+        }
+
+        .input-group input {
+            background: #1a1a1a;
+            border: 1px solid #444;
+            padding: 12px;
+            color: white;
+            border-radius: 4px;
+        }
+
+        .btn-save {
+            grid-column: span 2;
+            /* Faz o botão ocupar as duas colunas */
+            background: #ff6600;
+            color: white;
+            border: none;
+            padding: 15px;
+            cursor: pointer;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        /* Responsividade para celular: vira 1 coluna */
+        @media (max-width: 600px) {
+            .form-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .btn-save {
+                grid-column: span 1;
+            }
+        }
+        /* Responsividade para celular: vira 1 coluna */
+        @media (max-width: 760px) {
+   
+            .form-row-inner {
+                display: block !important;
+                gap: 10px !important;
+            }
+
+        }
+        .explanation-text {
+            color: aliceblue;
+            line-height: 1.6;
+            margin-top: 20px;
+        }
+
+        .explanation-text h3 {
+            color: #ff6600;
+            margin-bottom: 15px;
+            text-align: left !important;
+            /* Sobrescreve o center do seu CSS pai */
+        }
+
+        .explanation-text ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .explanation-text li {
+            margin-bottom: 10px;
+            padding-left: 15px;
+            border-left: 3px solid #ff6600;
+        }
+        .input-group input:focus {
+    border-color: #ff6600;
+    outline: none;
+    box-shadow: 0 0 5px rgba(255, 102, 0, 0.5);
+    transition: 0.3s;
+}
+    </style>
+
+
+
+    <footer class="main_footer container">
+        <div class="content">
+            <div class="colfooter">
+                <h4 class="titleFooter"> Menu</h4>
+                <ul>
+                    <li><a href="../index.html#fecond" title="Página Inícial">Treinos</a></li>
+                    <li><a href="../calculation.html" title="Sobre a Empresa">Cálculo de Calorias</a></li>
+                    <li><a href="../imc.html" title="Sobre a Empresa">Cálculo de IMC</a></li>
+                    <li><a href="../index.html#fourth" title="Fale Conosco">Plano</a></li>
+                </ul>
+            </div><!--Col Footer 1-->
+            <div class="colfooter">
+                <h4 class="titleFooter">Contato</h4>
+                <p><i class="bi bi-envelope"> </i> contato@seusite.com.br</p>
+                <p><i class="bi bi-telephone-forward"></i> </i> 21 90000-0000</p>
+                <p><i class="bi bi-whatsapp"></i> </i> 21 90000-0000</p>
+            </div><!--Col Footer 2-->
+            <div class="colfooter">
+                <h4 class="titleFooter"> Localização</h4>
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d467692.39581857994!2d-46.92497282395663!3d-23.681434537389432!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce448183a461d1%3A0x9ba94b08ff335bae!2zU8OjbyBQYXVsbywgU1A!5e0!3m2!1spt-BR!2sbr!4v1767139611269!5m2!1spt-BR!2sbr"
+                    width="100%" height="100%" style="border:0; border-radius: 10px ;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </form>
+            </div><!--Col Footer 3-->
+            <div class="clear"></div>
+        </div><!--Contant-->
+        <div class="main_footer_copy">
+            <div class="main_footer_copy-iconi">
+                <i class="bi bi-facebook"></i>
+                <i class="bi bi-threads"></i>
+                <i class="bi bi-instagram"></i>
+                <i class="bi bi-github"></i>
+            </div>
+            <p class="by">&copy; 2025 Desenvolvido por | <a href="https://jonasfabricio.wuaze.com">Jonas
+                    Fabricio</a></p>
+        </div>
+    </footer>
+
+    <!--Monitoramento de Scroll (Botão Topo)-->
+    <div class="scroll-aparecer">
+        <a href="#first">
+            <i class="bi bi-arrow-up-circle-fill"></i>
+        </a>
+    </div>
+
+    <script>
+        // 1. Controle do Menu Mobile
+        function toggleMenu() {
+            const menu = document.getElementById("mobileMenu");
+            const icon = document.getElementById("icon-menu");
+
+            menu.classList.toggle("active");
+
+            if (menu.classList.contains("active")) {
+                icon.classList.replace("bi-list", "bi-x");
+                document.body.style.overflow = "hidden"; // Trava o scroll ao abrir menu
+            } else {
+                icon.classList.replace("bi-x", "bi-list");
+                document.body.style.overflow = "auto";
+            }
+        }
+
+
+        // 2. Monitoramento de Scroll (Botão Topo)
+        window.addEventListener("scroll", function () {
+            const btnScroll = document.querySelector(".scroll-aparecer");
+            if (window.scrollY > 300) {
+                btnScroll.classList.add("scroll-active");
+            } else {
+                btnScroll.classList.remove("scroll-active");
+            }
+        });
+
+        // 3. Dropdown Button 
+        function myFunction() {
+            document.getElementById("myDropdown").classList.toggle("show");
+        }
+
+        // Close the dropdown if the user clicks outside of it
+        window.onclick = function (e) {
+            if (!e.target.matches('.dropbtn')) {
+                var myDropdown = document.getElementById("myDropdown");
+                if (myDropdown.classList.contains('show')) {
+                    myDropdown.classList.remove('show');
+                }
+            }
+        }
+    </script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BioMetric | Domine a Execução</title>
+    <link rel="icon" type="image/x-icon" href="./assets/img/icon-treino.png" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="./index.html">
+                <div class="logo">BIOMETRIC<span>.</span></div>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="./index.html#fecond" class="activer">Treinos</a></li>
+                <li>
+                    <div class="dropdown"><a class="dropbtn" onclick="myFunction()">Cálculos</a>
+                        <div class="dropdown-content" id="myDropdown">
+                            <div class="myDropdown-iconi"><i class="bi bi-caret-up-fill"></i></div>
+                            <a href="">Calorias</a>
+                            <a href="./imc.html">IMC</a>
+                        </div>
+                    </div>
+                </li>
+                <li><a href="./index.html#fourth">plano</a></li>
+
+
+            </ul>
+
+            <div class="menu-icon" onclick="toggleMenu()">
+                <i class="bi bi-list" id="icon-menu"></i>
+            </div>
+
+            <ul class="nav-links_buger" id="mobileMenu">
+                <li><a href="./index.html#fecond"><i class="bi bi-arrow-bar-left"></i> Treinos</a></li>
+                <li><a href=""><i class="bi bi-arrow-bar-left"></i> Cálculo de Calorias</a></li>
+                <li><a href="./imc.html"><i class="bi bi-arrow-bar-left"></i> Cálculo de IMC</a></li>
+                <li><a href="./index.html#fourth" onclick="toggleMenu()"><i class="bi bi-arrow-bar-left"></i> Plano</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+
+
+    <main>
+        <section class="section-first_calori" id="first">
+            <div class="first_calori-voltar"><a href="javascript:history.back()">Voltar</a></div>
+
+            <div class="first_calori-cont">
+                <h2>Calculadora de Calorias</h2>
+                <div class="first_calori-cont-traco"><span></span></div>
+                <p>Calculadora de calorias: quantas ingerir por dia</p>
+
+                <div class="irst_calori-cont-form">
+                    <form class="form-grid">
+                        <div class="input-group">
+                            <label>Seu sexo</label>
+                            <select>
+                                <option>Selecione</option>
+                                <option value="male">Masculino</option>
+                                <option value="female">Feminino</option>
+                            </select>
+                        </div>
+                        <div class="input-group">
+                            <label>Sua idade</label>
+                            <input type="number" id="altura" placeholder="Ex: 1.75" step="0.01">
+                        </div>
+                        <div class="input-group">
+                            <label>Peso (kg)</label>
+                            <input type="number" id="peso" placeholder="Ex: 80" step="0.1">
+                        </div>
+                        <div class="input-group">
+                            <label>Altura (m)</label>
+                            <input type="number" id="altura" placeholder="Ex: 1.75" step="0.01">
+                        </div>
+                        <div class="input-group">
+                            <label>Seu nível de atividade física</label>
+                            <select>
+                                <option>Selecione</option>
+                                <option value="1.2">Sedentário</option>
+                                <option value="1.375">Pouca atividade</option>
+                                <option value="1.55">Atividade moderada</option>
+                                <option value="1.725">Atividade intensa</option>
+                                <option value="1.9">Atividade muito intensa</option>
+                            </select>
+                        </div>
+
+                        <button type="submit" class="btn-save">Calcular Agora</button>
+                    </form>
+
+                    <div class="explanation-text">
+                        <h3>Como calcular e entender as calorias necessárias por dia:</h3>
+                        <div class="explanation-text-cont">
+
+                            <div class="info-footer">
+                                <h4>Cálculo de calorias diárias:</h4>
+                                <p><span>Calorias necessárias por dia com base no peso</span><br>Se você está buscando
+                                    ajustar sua ingestão de calorias diárias para emagrecer, ganhar peso ou manter a
+                                    forma, adaptar quantas calorias por dia você come baseado no seu peso atual é
+                                    essencial. Como é de se esperar, alguém com altura abaixo da média necessita de
+                                    menos calorias que uma pessoa mais alta que a média. Este é um dos motivos pelos
+                                    quais a necessidade de calorias diárias dos homens é normalmente maior do que as
+                                    calorias diárias das mulheres, pois homens tendem a ter estatura maior, o que também
+                                    influencia na quantidade de calorias diárias infantil. As pessoas que pesam mais
+                                    utilizam mais calorias por dia, assim demandam uma ingestão calórica maior. Com
+                                    nossa calculadora, você pode calcular a necessidade de calorias diárias infantil, de
+                                    homens e mulheres, pois considera os requerimentos do seu corpo no seu peso atual.
+                                    Também é importante perceber que utilizar a calculadora de calorias diárias e adotar
+                                    a ingestão recomendada diária é um processo. Se você busca ajustar sua quantidade de
+                                    calorias ingeridas por dia para emagrecer, isto deve ser feito de forma consistente
+                                    e saudável. Restringir a ingestão de calorias dramaticamente de uma hora para outra
+                                    geralmente gera um efeito ioiô, que faz você recuperar rapidamente o peso que havia
+                                    perdido e até mesmo superar o peso com que você iniciou. Durante a perda de peso, o
+                                    seu corpo vai se adaptando à ingestão mais baixa de calorias. Se você voltar a comer
+                                    como antes, o seu corpo poderá mostrar-se incapaz de gastar uma quantidade superior
+                                    de calorias.
+                                    <br><span>A importância da atividade diária</span><br>Se você deseja apenas calcular
+                                    sua Taxa Metabólica Basal, ou a quantidade de calorias que queima naturalmente,
+                                    mesmo em repouso, os fatores já mencionados são suficientes para calcular as
+                                    calorias diárias. Mas para calcular a quantidade de calorias de que você necessita
+                                    por dia, é importante lembrar de aspectos individuais, como o estilo de vida. O
+                                    nível de atividade diária é um elemento essencial para o cálculo de calorias
+                                    diárias. A ingestão diária de calorias para pessoas com uma profissão que demanda
+                                    movimento intenso, como trabalho em construção ou garçom, por exemplo, deve ser
+                                    superior a de uma pessoa que trabalha sentada num escritório. Para incorporar este
+                                    aspecto no cálculo de calorias diárias, nossa calculadora ajusta a fórmula com base
+                                    em seu nível de atividade. Para calcular suas calorias diárias com nossa calculadora
+                                    grátis, você deve indicar se seu estilo de vida é pouco ativo (ex.: trabalho em
+                                    escritório), um pouco ativo (ex.: professor), ativo (ex.: vendedor) ou muito ativo
+                                    (ex.: pedreiro). Assim, este nível de atividade física é considerado no cálculo das
+                                    suas necessidades calóricas diárias e lhe permite obter um valor mais personalizado.
+                                </p>
+                            </div>
+                            <div class="info-footer">
+                                <h4>Para que serve o cálculo?</h4>
+                                <p>Quantas calorias eu como por dia e de quantas calorias eu realmente necessito
+                                    diariamente? Estas são
+                                    perguntas que qualquer pessoa que se preocupa com a saúde e o peso já se fizeram.
+                                    Ingerir mais calorias
+                                    do que o corpo necessita por dia resulta em acúmulo de peso extra em forma de
+                                    gordura. Isto leva ao
+                                    sobrepeso, que pode contribuir para o desenvolvimento de doenças cardiovasculares e
+                                    pode levar à
+                                    obesidade. Por outro lado, um déficit de ingestão calórica pode ser também muito
+                                    perigoso. Privar o seu
+                                    corpo de nutrientes essenciais, minerais e vitaminas resulta em diversos problemas
+                                    de saúde. Por isso,
+                                    estar ciente da necessidade de calorias diárias do seu corpo é fundamental. Com a
+                                    calculadora de
+                                    calorias diárias online grátis do YAZIO, você calcula facilmente a ingestão diária
+                                    recomendada de
+                                    calorias para você. Basta inserir os dados necessários para saber qual é o caminho
+                                    para você chegar ao
+                                    peso que deseja e garantir boa saúde.
+                                    <br><span>Como funciona nossa Calculadora de Calorias Diárias</span><br>
+                                    Como nossa calculadora determina suas necessidades diárias de calorias? Sua ingestão
+                                    diária recomendada
+                                    de calorias depende de diferentes fatores, incluindo gênero, idade e atividade
+                                    diária. Nossa calculadora
+                                    de calorias diárias considera todas estas variáveis. O gênero, por exemplo, é
+                                    crucial para o cálculo de
+                                    calorias por dia. Como os homens têm geralmente um percentual de músculos maior que
+                                    as mulheres, e
+                                    músculos gastam calorias mais rápido que gordura, as necessidades diárias de
+                                    calorias para homens são
+                                    naturalmente maiores que as calorias diárias de que as mulheres necessitam. Idade
+                                    também é um aspecto
+                                    importante, pois com o passar dos anos o corpo queima menos calorias por dia. Ou
+                                    seja, à medida que uma
+                                    pessoa envelhece e o seu metabolismo fica mais lento, suas necessidades calóricas
+                                    diminuem. Este é um
+                                    fator que merece atenção, pois implica que as pessoas, com o passar do tempo,
+                                    diminuam sua ingestão de
+                                    calorias por dia, caso contrário, o resultado será aumento de peso de um ano para o
+                                    outro. Por último, o
+                                    estilo de vida e nível de atividade é determinante. Os que são fisicamente ativos
+                                    queimam mais calorias
+                                    por dia e consequentemente a quantidade de calorias necessárias por dia é maior.
+                                    Além disto, os que
+                                    praticam esportes regularmente e, como resultado, desenvolvem massa muscular, também
+                                    têm um valor maior
+                                    de ingestão recomendada de calorias.
+                                </p>
+                            </div>
+                            <div class="info-footer">
+                                <h4>Interpretando os resultados:</h4>
+                                <p><span>Calorias diárias & peso ideal</span>
+                                    <br>Uma vez que todos os fatores relevantes são considerados e você envia seus dados
+                                    pessoais, nossa calculadora lhe apresenta quantas calorias por dia seu corpo
+                                    necessita. Além disto, lhe recomendamos a quantidade de calorias por dia que você
+                                    deve ingerir para alcançar seu objetivo de peso. Por exemplo, para emagrecer de
+                                    forma saudável, a quantidade de calorias diárias que você ingere deve ser de 400
+                                    -500 menos do que você normalmente come. Já quem deseja ganhar peso, deve aumentar a
+                                    ingestão em 300 -500 calorias no dia.
+                                </p>
+                            </div>
+
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <style>
+        .irst_calori-cont-form form {
+            display: grid;
+            border: 1px solid #ff6600;
+            background: #2b2b2b;
+            padding: 20px;
+            gap: 25px;
+        }
+
+        .irst_calori-cont-form {
+            padding: 40px;
+
+
+        }
+
+
+        .section-first_calori {
+            width: 100%;
+            height: 100%;
+            background-color: #353535;
+
+        }
+
+        .first_calori-voltar a {
+            text-decoration: none;
+            color: aliceblue;
+            background: #ff6600;
+            padding: 9px;
+            text-transform: uppercase;
+        }
+
+        .first_calori-voltar {
+            padding: 10px;
+            width: 100%;
+            background: #252525;
+
+        }
+
+        .first_calori-voltar a:hover {
+            background: transparent;
+            border: 1px solid #ff6600;
+            color: #ff6600;
+        }
+
+        .first_calori-cont {
+            width: 100%;
+            height: 100%;
+            background-color: #353535;
+        }
+
+        .first_calori-cont H2 {
+            text-align: center;
+            padding-top: 30px;
+            text-transform: uppercase;
+        }
+
+        .first_calori-cont p {
+            text-align: center;
+            padding-top: 30px;
+            text-transform: uppercase;
+        }
+
+        .first_calori-cont-traco {
+            display: flex;
+            justify-content: center;
+        }
+
+        .first_calori-cont span {
+            background: #ff6600;
+            width: 100px;
+            height: 3px;
+        }
+
+
+
+        .form-grid {
+            display: grid;
+            /* Cria 2 colunas de tamanhos iguais */
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+
+        }
+
+        .input-group {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .input-group label {
+            color: #ff6600;
+            margin-bottom: 8px;
+            font-size: 0.9rem;
+            font-weight: bold;
+        }
+
+        .input-group input {
+            background: #1a1a1a;
+            border: 1px solid #444;
+            padding: 12px;
+            color: white;
+            border-radius: 4px;
+        }
+
+        .input-group select {
+            background: #1a1a1a;
+            border: 1px solid #444;
+            padding: 12px;
+            color: white;
+            border-radius: 4px;
+        }
+
+        .btn-save {
+            grid-column: span 2;
+            /* Faz o botão ocupar as duas colunas */
+            background: #ff6600;
+            color: white;
+            border: none;
+            padding: 15px;
+            cursor: pointer;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        /* Responsividade para celular: vira 1 coluna */
+        @media (max-width: 600px) {
+            .form-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .btn-save {
+                grid-column: span 1;
+            }
+        }
+
+        .explanation-text {
+            color: aliceblue;
+            line-height: 1.6;
+            margin-top: 20px;
+
+        }
+
+        .explanation-text h3 {
+            color: #ff6600;
+            margin-bottom: 15px;
+            text-align: left !important;
+            /* Sobrescreve o center do seu CSS pai */
+        }
+
+
+        .explanation-text-cont {
+            display: grid;
+            justify-content: center;
+            text-align: center;
+
+        }
+
+        /* ... Seu CSS anterior se mantém, adicione ou substitua estes: ... */
+
+        .irst_calori-cont-form {
+            max-width: 800px;
+            /* Evita que o formulário fique largo demais em telas grandes */
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .explanation-text {
+            margin-top: 40px;
+            background: #1a1a1a;
+            /* Um tom mais escuro para destacar do fundo */
+            padding: 25px;
+            border-radius: 8px;
+            border-left: 4px solid #ff6600;
+        }
+
+        .explanation-text-cont p {
+            text-align: left;
+            text-transform: none;
+            /* Remove o uppercase para facilitar leitura de textos longos */
+            padding: 10px 0;
+        }
+
+        .img-tabela {
+            max-width: 100%;
+            height: auto;
+            margin: 20px 0;
+            border: 1px solid #444;
+        }
+
+        .info-footer h4 {
+            color: #ff6600;
+            margin-top: 20px;
+            text-align: left;
+        }
+
+        /* Ajuste no botão para não colar na explicação */
+        .btn-save {
+            margin-bottom: 10px;
+        }
+    </style>
+
+
+    <footer class="main_footer container">
+        <div class="content">
+            <div class="colfooter">
+                <h4 class="titleFooter"> Menu</h4>
+                <ul>
+                    <li><a href="./index.html#fecond" title="Página Inícial">Treinos</a></li>
+                    <li><a href="" title="Sobre a Empresa">Cálculo de Calorias</a></li>
+                    <li><a href="./imc.html" title="Sobre a Empresa">Cálculo de IMC</a></li>
+                    <li><a href="./index.html#fourth" title="Fale Conosco">Plano</a></li>
+                </ul>
+            </div><!--Col Footer 1-->
+            <div class="colfooter">
+                <h4 class="titleFooter">Contato</h4>
+                <p><i class="bi bi-envelope"> </i> contato@seusite.com.br</p>
+                <p><i class="bi bi-telephone-forward"></i> </i> 21 90000-0000</p>
+                <p><i class="bi bi-whatsapp"></i> </i> 21 90000-0000</p>
+            </div><!--Col Footer 2-->
+            <div class="colfooter">
+                <h4 class="titleFooter"> Localização</h4>
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d467692.39581857994!2d-46.92497282395663!3d-23.681434537389432!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce448183a461d1%3A0x9ba94b08ff335bae!2zU8OjbyBQYXVsbywgU1A!5e0!3m2!1spt-BR!2sbr!4v1767139611269!5m2!1spt-BR!2sbr"
+                    width="100%" height="100%" style="border:0; border-radius: 10px ;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </form>
+            </div><!--Col Footer 3-->
+            <div class="clear"></div>
+        </div><!--Contant-->
+        <div class="main_footer_copy">
+            <div class="main_footer_copy-iconi">
+                <i class="bi bi-facebook"></i>
+                <i class="bi bi-threads"></i>
+                <i class="bi bi-instagram"></i>
+                <i class="bi bi-github"></i>
+            </div>
+            <p class="by">&copy; 2025 Desenvolvido por | <a href="https://jonasfabricio.wuaze.com">Jonas
+                    Fabricio</a></p>
+        </div>
+    </footer>
+
+    <!--Monitoramento de Scroll (Botão Topo)-->
+    <div class="scroll-aparecer">
+        <a href="#first">
+            <i class="bi bi-arrow-up-circle-fill"></i>
+        </a>
+    </div>
+
+    <script>
+        // 1. Controle do Menu Mobile
+        function toggleMenu() {
+            const menu = document.getElementById("mobileMenu");
+            const icon = document.getElementById("icon-menu");
+
+            menu.classList.toggle("active");
+
+            if (menu.classList.contains("active")) {
+                icon.classList.replace("bi-list", "bi-x");
+                document.body.style.overflow = "hidden"; // Trava o scroll ao abrir menu
+            } else {
+                icon.classList.replace("bi-x", "bi-list");
+                document.body.style.overflow = "auto";
+            }
+        }
+
+
+        // 2. Monitoramento de Scroll (Botão Topo)
+        window.addEventListener("scroll", function () {
+            const btnScroll = document.querySelector(".scroll-aparecer");
+            if (window.scrollY > 300) {
+                btnScroll.classList.add("scroll-active");
+            } else {
+                btnScroll.classList.remove("scroll-active");
+            }
+        });
+
+        // 3. Dropdown Button 
+        function myFunction() {
+            document.getElementById("myDropdown").classList.toggle("show");
+        }
+
+        // Close the dropdown if the user clicks outside of it
+        window.onclick = function (e) {
+            if (!e.target.matches('.dropbtn')) {
+                var myDropdown = document.getElementById("myDropdown");
+                if (myDropdown.classList.contains('show')) {
+                    myDropdown.classList.remove('show');
+                }
+            }
+        }
+    </script>
+
+
+</body>
+
+</html>

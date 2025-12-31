@@ -1,0 +1,835 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #0f0f0f;
+  color: #ffffff;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* menu */
+header {
+  background-color: #1a1a1ae3;
+  backdrop-filter: blur(10px);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  text-transform: uppercase;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 5%;
+}
+.navbar a{
+ text-decoration: none;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 2.5rem;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #ff6600;
+}
+
+.nav-links .activer {
+  color: #ff6600;
+}
+
+.nav-links .activer:hover {
+  color: #ff6600;
+}
+
+.nav-links_buger {
+  display: none;
+  position: fixed;
+  top: 80px;
+  right: -100%;
+  width: 70%;
+  height: 100vh;
+
+  background-color: #1a1a1a;
+  flex-direction: column;
+  align-items: center;
+  justify-content: baseline;
+
+  gap: 2rem;
+  list-style: none;
+  box-shadow: -10px 0 30px rgba(0, 0, 0, 0.397);
+  transition: 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  z-index: 10000;
+  padding: 30px 10px;
+}
+
+.nav-links_buger.active {
+  right: 0;
+  display: flex;
+}
+
+.nav-links_buger li {
+  width: 100%;
+  background: #ff6600;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+.nav-links_buger li a {
+  text-decoration: none;
+  color: #ffffff;
+  font-size: 15px;
+  width: 100%;
+  font-weight: 600;
+}
+
+.menu-icon {
+  display: none;
+  font-size: 2rem;
+  color: var(--primary);
+  cursor: pointer;
+  z-index: 10001;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: -1px;
+  color: #ffffff;
+}
+
+.logo span {
+  color: #ff6600;
+}
+
+/* Dropdown Button */
+.dropdown {
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+}
+
+/* Dropdown Content (Hidden by Default) */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f1f1f1;
+  min-width: 160px;
+  border-radius: 5px;
+  box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+  z-index: 1;
+  margin-top: 20px;
+}
+
+/* Links inside the dropdown */
+.dropdown-content a {
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+
+/* Change color of dropdown links on hover */
+.dropdown-content a:hover {
+  background-color: #ddd;
+  border-radius: 5px;
+}
+
+/* Show the dropdown menu (use JS to add this class to the .dropdown-content container when the user clicks on the dropdown button) */
+.show {
+  display: block;
+}
+
+.myDropdown-iconi {
+  position: absolute;
+  top: -16px;
+}
+
+.myDropdown-iconi i {
+  font-size: 20px;
+  color: #f1f1f1;
+}
+
+/* MENU RESPONSIVIDADE */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 1.2rem 5%;
+  }
+
+  .nav-links {
+    display: none;
+  }
+
+  .menu-icon {
+    display: block;
+  }
+}
+
+/* section-first */
+.section-first {
+  text-align: center;
+  display: grid;
+  width: 100%;
+  justify-content: center !important;
+  align-items: center;
+  background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+    url("../img/capa.jpg");
+  background-size: cover;
+
+  background-position: center;
+  background-position-y: bottom;
+}
+
+.section-first h1 {
+  font-size: 50px;
+}
+
+.section-first p {
+  font-size: 20px;
+  position: relative;
+  bottom: 80px;
+  color: rgb(224, 224, 224);
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+
+.section-first-button {
+  display: flex;
+  justify-content: center;
+  position: relative;
+  bottom: 50px;
+}
+
+.section-first a {
+  background-color: #ff5100;
+  border: none;
+  width: 400px;
+  text-decoration: none;
+  padding: 15px 30px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+/* 2. Wobble Animation */
+.section-first a:hover {
+  animation: wobble 2s;
+  background-color: #ff6600;
+}
+
+@keyframes wobble {
+  0%,
+  100% {
+    transform: translateX(0%);
+  }
+
+  15% {
+    transform: translateX(-8%) rotate(-5deg);
+  }
+
+  30% {
+    transform: translateX(2%) rotate(3deg);
+  }
+
+  45% {
+    transform: translateX(-8%) rotate(-3deg);
+  }
+
+  60% {
+    transform: translateX(2%) rotate(2deg);
+  }
+
+  75% {
+    transform: translateX(-2%) rotate(-1deg);
+  }
+}
+
+/* MENU RESPONSIVIDADE */
+@media (max-width: 768px) {
+  .section-first {
+    padding: 10px;
+  }
+
+  .section-first h1 {
+    font-size: 25px;
+  }
+
+  .section-first p {
+    font-size: 17px;
+    position: relative;
+    bottom: 80px;
+  }
+
+  .section-first-button {
+    display: flex;
+    justify-content: center;
+    position: relative;
+    bottom: 50px;
+  }
+
+  .section-first a {
+    width: 250px;
+  }
+}
+
+.section-first {
+  width: 100%;
+  height: 100vh;
+  background-color: #444444;
+}
+
+/* section-meio-first */
+.section-meio-first {
+  background: #1a1a1a;
+  height: 100%;
+  width: 100%;
+  box-shadow: 0 10px 20px rgba(226, 113, 21, 0.904);
+
+  display: flex;
+  /* Use flexbox for layout */
+  flex-wrap: wrap;
+  /* Allow cards to wrap to the next line */
+  justify-content: center;
+  /* Center cards in the container */
+  gap: 20px;
+  /* Add space between cards */
+  padding: 25px 15px;
+}
+
+.section-meio-first .card {
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+  /* Add shadow for depth */
+  transition: 0.3s;
+  width: 300px;
+  /* Set a fixed width for desktop view */
+  background-color: #222121b7;
+  border-radius: 10px;
+  /* Rounded corners */
+  overflow: hidden;
+  /* Ensures image corners match card corners */
+}
+
+.section-meio-first .card p {
+  text-align: center;
+  padding-top: 20px;
+}
+
+.section-meio-first .card p img {
+  width: 45px;
+}
+
+/* Add a deeper shadow on hover */
+.section-meio-first .card:hover {
+  box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.2);
+}
+
+.section-meio-first .container {
+  padding: 15px;
+  text-align: center;
+}
+
+.section-meio-first button {
+  color: #cf5b0e;
+  padding: 10px 15px;
+  border: none;
+  cursor: pointer;
+  width: 100%;
+  margin-top: 10px;
+  border-radius: 4px;
+}
+
+/* Make the cards stack vertically on small screens */
+@media screen and (max-width: 600px) {
+  .section-meio-first .card {
+    width: 100%;
+    /* Full width on small screens */
+  }
+}
+
+/* section-fecond */
+.section-fecond {
+  width: 100%;
+  height: 100%;
+  background-color: #353535;
+}
+
+.section-fecond H2 {
+  text-align: center;
+  padding-top: 40px;
+}
+
+.section-fecond-traco {
+  display: flex;
+  justify-content: center;
+}
+
+.section-fecond-traco span {
+  background: #ff6600;
+  width: 200px;
+  height: 3px;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  padding: 50px 5%;
+}
+
+.card {
+  background: #524f4f8f;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.3s;
+  border: 1px solid #414141;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  border-color: #ff6600;
+}
+
+.video-placeholder {
+  height: 200px;
+  padding-bottom: 30px;
+  background: #252525;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ff6600;
+}
+
+.video-placeholder span img {
+  height: 100%;
+  width: 100%;
+  background: #252525;
+  background-position: center;
+  background-size: cover;
+}
+
+.card-content {
+  padding: 20px;
+}
+
+.card-link a {
+  width: 100%;
+  text-decoration: none;
+  color: #ff6600;
+  background: transparent;
+  border: 1px solid #ff6600;
+  color: #ff6600;
+  padding: 10px;
+  cursor: pointer;
+  margin-top: 10px;
+  text-align: center;
+}
+
+.card-link a:hover {
+  background: #ff6600;
+  color: #fafafa;
+}
+
+.card-link {
+  position: relative;
+  display: flex;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 768px) {
+  .video-placeholder {
+    padding-bottom: 60px;
+  }
+}
+
+/* section-meio-third */
+.section-meio-third {
+  width: 100%;
+  height: 100%;
+  background-color: #5e5b5b;
+}
+
+.section-meio-third H2 {
+  text-align: center;
+  padding-top: 40px;
+  text-transform: uppercase;
+}
+
+.section-meio-third-traco {
+  display: flex;
+  justify-content: center;
+}
+
+.section-meio-third-traco span {
+  background: #ff6600;
+  width: 200px;
+  height: 3px;
+}
+
+.section-meio-third-text {
+  text-align: center;
+  padding: 40px;
+}
+
+.section-meio-third {
+  background-image: url(../img/capa.jpg);
+  background-attachment: fixed;
+  /* Efeito parallax */
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  filter: brightness(50%);
+  opacity: 0.8;
+}
+
+/* section-fourth */
+.section-fourth {
+  background-color: #353535;
+  height: 100%;
+  width: 100%;
+
+  display: flex;
+  /* Use flexbox for layout */
+  flex-wrap: wrap;
+  /* Allow cards to wrap to the next line */
+  justify-content: center;
+  /* Center cards in the container */
+  gap: 20px;
+  /* Add space between cards */
+  padding: 25px 15px;
+}
+
+.section-fourth .card {
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+  /* Add shadow for depth */
+  transition: 0.3s;
+  width: 300px;
+  height: 100%;
+  padding: 10px;
+  /* Set a fixed width for desktop view */
+  background-color: #222121b7;
+  border-radius: 10px;
+  /* Rounded corners */
+  overflow: hidden;
+
+  /* Ensures image corners match card corners */
+}
+
+.section-fourth .card p {
+  text-align: center;
+
+  height: 100px;
+}
+
+.section-fourth .card p img {
+  width: 45px;
+  position: relative;
+  top: 10px;
+}
+
+.fourth-card-link {
+  width: 100%;
+  position: relative;
+  display: grid;
+  justify-content: center;
+  align-items: center;
+}
+
+.fourth-card-link h1 {
+  position: relative;
+  bottom: 10px;
+}
+
+.fourth-card-link a {
+  padding: 5px;
+  text-decoration: none;
+  text-align: center;
+  border: 1px solid #414141;
+  width: 100% !important;
+
+  background: #ff6600;
+  color: #fafafa;
+}
+
+.fourth-card-link a:hover {
+  background: #ff660000;
+  color: #ff6804;
+  border: 1px solid #ff6600;
+}
+
+/* Add a deeper shadow on hover */
+.section-fourth .card:hover {
+  box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.2);
+}
+
+.section-fourth .container {
+  padding: 15px;
+  text-align: center;
+}
+
+.section-fourth .container p {
+  bottom: 20px;
+  position: relative;
+}
+
+.section-fourth .container h4 {
+  bottom: 40px;
+  position: relative;
+}
+
+.section-meio-plano {
+  width: 100%;
+  height: 100%;
+  background-color: #353535;
+}
+
+.section-meio-plano H2 {
+  text-align: center;
+  padding-top: 30px;
+  text-transform: uppercase;
+}
+
+.section-meio-plano-traco {
+  display: flex;
+  justify-content: center;
+}
+
+.section-meio-plano span {
+  background: #ff6600;
+  width: 100px;
+  height: 3px;
+}
+
+/* Make the cards stack vertically on small screens */
+@media screen and (max-width: 600px) {
+  .section-fourth .card {
+    width: 100%;
+    /* Full width on small screens */
+  }
+}
+
+/* footer */
+.main_footer {
+  background-color: #1a1a1ae3;
+  color: #fff;
+  font-size: 1em;
+}
+
+.main_footer .content {
+  float: left;
+  width: 80%;
+  margin: 0 10%;
+  padding: 5em 0;
+}
+
+.container {
+  float: left;
+  width: 100%;
+}
+
+.colfooter {
+  width: 100%;
+  height: auto;
+  float: left;
+  margin-bottom: 2em;
+}
+
+.colfooter ul {
+  width: 100%;
+  float: left;
+}
+
+.colfooter ul li {
+  padding: 0.2em 0em;
+}
+
+.colfooter ul li a {
+  text-decoration: none;
+  color: #ffffff;
+  font-size: 1em;
+  transition: 0.2s;
+}
+
+.colfooter ul li a i {
+  font-size: 0.5em;
+}
+
+.colfooter ul li a:hover {
+  color: #cf5b0e;
+}
+
+.colfooter .titleFooter {
+  font-family: "Lato", sans-serif;
+  font-size: 1.3em;
+  color: #ffffff;
+  padding-bottom: 0.5em;
+  margin-bottom: 0.5em;
+  border-bottom: 1px #cf5b0e solid;
+}
+
+.colfooter p {
+  font-family: "Lato", sans-serif;
+  color: #ffffff;
+  font-size: 1em;
+  height: 25px;
+}
+
+.colfooter .redesocial {
+  color: #ffffff;
+  float: left;
+  text-decoration: none;
+  display: block;
+  width: 100%;
+  margin-bottom: 10px;
+  transition: 0.2s;
+}
+
+.colfooter .redesocial:hover {
+  color: #cf5b0e;
+  transition: 0.2s;
+}
+
+.main_footer_copy {
+  background-color: #252525e3;
+  width: 100%;
+
+  display: flex;
+
+  justify-content: space-between;
+  font-family: "Lato", sans-serif;
+  text-align: center;
+  padding: 20px 80px;
+}
+
+.main_footer_copy-iconi i {
+  padding: 10px;
+}
+
+.main_footer_copy-iconi i:hover {
+  color: #cf5b0e;
+  cursor: pointer;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 768px) {
+  .main_footer_copy {
+    display: grid;
+    justify-content: center;
+    padding: 50px 20px;
+  }
+
+  .main_footer_copy-iconi {
+    padding-bottom: 20px;
+  }
+}
+
+.main_footer_copy p {
+  font-size: 1em;
+  color: #ffffff;
+  height: 20px;
+}
+
+.main_footer_copy .m-b-footer {
+  margin-bottom: 0.5em;
+}
+
+.main_footer_copy .by {
+  font-size: 0.96em;
+}
+
+.main_footer_copy .by a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.main_footer_copy a {
+  text-decoration: none !important;
+}
+
+.main_footer_copy .by a:hover {
+  text-decoration: underline;
+  color: #f06305;
+}
+
+.main_footer_copy .by i {
+  font-size: 0.96em;
+  margin-right: 3px;
+  color: #e82626;
+}
+
+/*Responsivo*/
+/*768PX BREAKPOINT*/
+@media (min-width: 48em) {
+  .colfooter {
+    width: 30%;
+    margin-right: 5%;
+    margin-bottom: 0;
+  }
+
+  .colfooter:nth-of-type(3n + 0) {
+    margin-right: 0;
+    border-right: 0;
+  }
+
+  .footer-arrow svg {
+    height: 50px;
+  }
+}
+
+/*960PX BREAKPOINT*/
+@media (min-width: 60em) {
+  .footer-arrow svg {
+    height: 70px;
+  }
+}
+
+/*1280PX BREAKPOINT*/
+@media (min-width: 80em) {
+  .footer-arrow svg {
+    height: 90px;
+  }
+}
+
+/* Monitoramento de Scroll (Botão Topo) */
+.scroll-aparecer {
+  position: fixed;
+  bottom: 10px;
+  right: 20px;
+  opacity: 0;
+  visibility: hidden;
+
+  transition: all 0.4s ease;
+}
+
+.scroll-aparecer i {
+  font-size: 2.5rem;
+  color: #ff6600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.scroll-aparecer i:hover {
+  color: #cf5b0e;
+  transform: scale(1.1);
+}
+
+.scroll-active {
+  opacity: 1;
+  visibility: visible;
+}
